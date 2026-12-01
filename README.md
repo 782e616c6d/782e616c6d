@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Friday Five — November 27, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-november-27-2026-red-hat)
-- [Prove your AI agent guardrails work](https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/)
-- [How Red Hat and Odine unify sovereign telco cloud management](https://www.redhat.com/en/blog/how-red-hat-and-odine-unify-sovereign-telco-cloud-management)
-- [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
-- [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra)
+- [Migrating virtual machines to Red Hat OpenShift Service on AWS](https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws)
+- [Enterprise Live Migrations is now generally available](https://devblogs.microsoft.com/devops/elm/)
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+- [Why trustworthy AI starts with community governance](https://www.redhat.com/en/blog/why-trustworthy-ai-starts-community-governance)
+- [Red Hat delivers Day 0 support for NVIDIA Vera Rubin platform](https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
