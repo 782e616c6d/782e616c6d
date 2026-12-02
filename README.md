@@ -55,10 +55,10 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
 - [Migrating virtual machines to Red Hat OpenShift Service on AWS](https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws)
-- [Enterprise Live Migrations is now generally available](https://devblogs.microsoft.com/devops/elm/)
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
-- [Why trustworthy AI starts with community governance](https://www.redhat.com/en/blog/why-trustworthy-ai-starts-community-governance)
-- [Red Hat delivers Day 0 support for NVIDIA Vera Rubin platform](https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform)
+- [Why Governed Automation Is the Prerequisite for Enterprise AI: Red Hat Named a Leader in the Q4 2026 Forrester Wave™](https://www.redhat.com/en/blog/why-governed-automation-prerequisite-enterprise-ai-red-hat-named-leader-q4-2026-forrester-wavetm)
+- [Simplifying SQL Server deployment on Red Hat Enterprise Linux in Microsoft Azure](https://www.redhat.com/en/blog/simplifying-sql-server-deployment-red-hat-enterprise-linux-azure)
+- [Securing the autonomous enterprise:  Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA](https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia)
+- [Red Hat named a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026](https://www.redhat.com/en/blog/red-hat-named-leader-forrester-wavetm-infrastructure-automation-platforms-q4-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
