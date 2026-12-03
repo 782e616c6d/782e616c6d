@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Migrating virtual machines to Red Hat OpenShift Service on AWS](https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws)
-- [Why Governed Automation Is the Prerequisite for Enterprise AI: Red Hat Named a Leader in the Q4 2026 Forrester Wave™](https://www.redhat.com/en/blog/why-governed-automation-prerequisite-enterprise-ai-red-hat-named-leader-q4-2026-forrester-wavetm)
-- [Simplifying SQL Server deployment on Red Hat Enterprise Linux in Microsoft Azure](https://www.redhat.com/en/blog/simplifying-sql-server-deployment-red-hat-enterprise-linux-azure)
-- [Securing the autonomous enterprise:  Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA](https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia)
-- [Red Hat named a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026](https://www.redhat.com/en/blog/red-hat-named-leader-forrester-wavetm-infrastructure-automation-platforms-q4-2026)
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
+- [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
+- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
+- [Red Hat Satellite 6.20 limited availability is here for accepted program participants](https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants)
+- [333% 3-year ROI, payback in under 6 months: Forrester Total Economic Impact™ of Red Hat OpenShift](https://www.redhat.com/en/blog/333-3-year-roi-payback-under-6-months-forrester-total-economic-impact-red-hat-openshift)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
