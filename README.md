@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [Friday Five — December 4, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-4-2026-red-hat)
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
 - [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
 - [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
 - [Red Hat Satellite 6.20 limited availability is here for accepted program participants](https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants)
-- [333% 3-year ROI, payback in under 6 months: Forrester Total Economic Impact™ of Red Hat OpenShift](https://www.redhat.com/en/blog/333-3-year-roi-payback-under-6-months-forrester-total-economic-impact-red-hat-openshift)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
