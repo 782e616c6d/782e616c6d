@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [Docker and the move to post-quantum cryptography](https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/)
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
+- [Prove it in the region, run it in the enclave: 4 questions for sovereign AI](https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai)
+- [How Red Hat Lightspeed helps you achieve modern management readiness](https://www.redhat.com/en/blog/how-red-hat-lightspeed-helps-you-achieve-modern-management-readiness)
 - [Friday Five — December 4, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-4-2026-red-hat)
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
-- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-- [Red Hat Satellite 6.20 limited availability is here for accepted program participants](https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
