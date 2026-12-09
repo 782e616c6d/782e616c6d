@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [How to use Docker Sandboxes with Zed and Claude Code](https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/)
-- [Why a single-node cluster is not an ideal hub](https://www.redhat.com/en/blog/why-single-node-cluster-not-ideal-hub)
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
-- [Docker and the move to post-quantum cryptography](https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/)
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
+- [December patches for Azure DevOps Server](https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/)
+- [Viral month data transfer costs on the new AWS Amplify and other hosts](https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/)
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+- [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/)
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
