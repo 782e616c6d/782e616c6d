@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [December patches for Azure DevOps Server](https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/)
-- [Viral month data transfer costs on the new AWS Amplify and other hosts](https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/)
-- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
-- [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/)
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+- [Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK](https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/)
+- [Documentation has a new reader: How we rebuilt docs at Dynatrace](https://www.dynatrace.com/news/blog/documentation-has-a-new-reader-how-we-rebuilt-docs-at-dynatrace/)
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+- [Ito.ai is Joining Docker](https://www.docker.com/blog/ito-ai-is-joining-docker/)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
