@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK](https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/)
-- [Documentation has a new reader: How we rebuilt docs at Dynatrace](https://www.dynatrace.com/news/blog/documentation-has-a-new-reader-how-we-rebuilt-docs-at-dynatrace/)
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
-- [Ito.ai is Joining Docker](https://www.docker.com/blog/ito-ai-is-joining-docker/)
+- [Friday Five — December 11, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat)
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information)
+- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
