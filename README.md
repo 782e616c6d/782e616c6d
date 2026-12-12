@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
+- [Reduce PAT usage in Azure DevOps: 2026 refresh](https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/)
+- [Multi-tier remediation orchestration for moving trusted fixes to production](https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production)
 - [Friday Five — December 11, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat)
-- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
-- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information)
-- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+- [Expanding your migration paths: What’s new in Red Hat’s migration toolkit for virtualization 5](https://www.redhat.com/en/blog/expanding-your-migration-paths-whats-new-red-hats-migration-toolkit-virtualization-5)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
