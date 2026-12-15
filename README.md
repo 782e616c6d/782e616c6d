@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
-- [Reduce PAT usage in Azure DevOps: 2026 refresh](https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/)
-- [Multi-tier remediation orchestration for moving trusted fixes to production](https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production)
-- [Friday Five — December 11, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat)
-- [Expanding your migration paths: What’s new in Red Hat’s migration toolkit for virtualization 5](https://www.redhat.com/en/blog/expanding-your-migration-paths-whats-new-red-hats-migration-toolkit-virtualization-5)
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+- [The neocloud playbook: Turning GPU capacity into software revenue](https://www.redhat.com/en/blog/neocloud-playbook-turning-gpu-capacity-software-revenue)
+- [Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance](https://www.redhat.com/en/blog/breaking-performance-barrier-openshift-virtualization-delivers-enterprise-grade-sql-server-performance)
+- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
+- [Meet Skydive](https://openai.com/index/meet-skydive)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
