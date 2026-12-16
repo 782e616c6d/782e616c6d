@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble)
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
+- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
 - [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
 - [The neocloud playbook: Turning GPU capacity into software revenue](https://www.redhat.com/en/blog/neocloud-playbook-turning-gpu-capacity-software-revenue)
-- [Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance](https://www.redhat.com/en/blog/breaking-performance-barrier-openshift-virtualization-delivers-enterprise-grade-sql-server-performance)
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
-- [Meet Skydive](https://openai.com/index/meet-skydive)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
