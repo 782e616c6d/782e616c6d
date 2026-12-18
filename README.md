@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Why sustainable speed, not machine speed, should be IT security’s goal](https://www.redhat.com/en/blog/why-sustainable-speed-not-machine-speed-should-be-it-securitys-goal)
-- [Introducing Model Customization Studio: An agent-guided experience for purpose-built models](https://www.redhat.com/en/blog/introducing-model-customization-studio-agent-guided-experience-purpose-built-models)
-- [How open hybrid infrastructure powers the agentic era](https://www.redhat.com/en/blog/how-open-hybrid-infrastructure-powers-agentic-era)
-- [Data Connect Hub: A unified foundation for security-focused enterprise connectivity](https://www.redhat.com/en/blog/data-connect-hub-unified-foundation-security-focused-enterprise-connectivity)
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
+- [Friday Five — December 18, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat)
+- [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/)
+- [AWS CloudFormation now supports stack aliases to rename stacks without recreating them](https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/)
+- [Global post-election report](https://openai.com/index/global-post-election-report)
+- [Docker Sandboxes Now Come with Built-in Inference](https://www.docker.com/blog/docker-sandboxes-built-in-inference/)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
