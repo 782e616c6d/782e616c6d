@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Friday Five — December 18, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat)
-- [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/)
-- [AWS CloudFormation now supports stack aliases to rename stacks without recreating them](https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/)
-- [Global post-election report](https://openai.com/index/global-post-election-report)
-- [Docker Sandboxes Now Come with Built-in Inference](https://www.docker.com/blog/docker-sandboxes-built-in-inference/)
+- [Top Sessions from the Developer Tools Track at AWS re:Invent 2026](https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/)
+- [What we shipped on Docker Hub in 2026](https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/)
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
