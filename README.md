@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
-- [Top Sessions from the Developer Tools Track at AWS re:Invent 2026](https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/)
-- [What we shipped on Docker Hub in 2026](https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/)
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
-- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
+- [How to Sandbox Claude Code: Run It Unattended, Safely](https://www.docker.com/blog/how-to-sandbox-claude-code/)
+- [Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run](https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/)
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
+- [The next generation of game development](https://openai.com/index/next-generation-game-development)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
