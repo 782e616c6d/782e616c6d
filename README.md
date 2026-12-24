@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [Friday Five — December 25, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat)
+- [Animating worlds](https://openai.com/index/animating-worlds)
+- [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
 - [My 2026 in Agents](https://www.docker.com/blog/my-2026-in-agents/)
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
-- [Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI](https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai)
-- [How hybrid cloud helps overcome hardware procurement delays](https://www.redhat.com/en/blog/when-hardware-lead-times-stall-your-roadmap-how-red-hat-openshift-cloud-services-keep-projects-moving)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
