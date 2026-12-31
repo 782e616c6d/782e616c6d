@@ -54,11 +54,11 @@ I am a student of DevOps and Data Science. <img src="https://media.giphy.com/med
 
 ### 📕 Latest Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+- [6 Best Tools to Pair with Claude Code](https://www.docker.com/blog/best-tools-claude-code/)
 - [Friday Five — December 25, 2026 | Red Hat](https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat)
 - [Animating worlds](https://openai.com/index/animating-worlds)
 - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
-- [My 2026 in Agents](https://www.docker.com/blog/my-2026-in-agents/)
 <!-- BLOG-POST-LIST:END -->
 
 ### :hammer_and_wrench: Languages and Tools :
